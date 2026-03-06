@@ -16,3 +16,6 @@ outputs/
 
 # logs
 *.log
+
+runs/
+outputs/
