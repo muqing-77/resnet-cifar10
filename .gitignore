@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.pyc
+
+# dataset
+datasets/
+
+# outputs
+outputs/
+
+# checkpoints
+*.pt
+
+# vscode
+.vscode/
+
+# logs
+*.log
